@@ -1,0 +1,98 @@
+{
+  "mlp_2layer": {
+    "overall": {
+      "accuracy": 0.4832615180643023,
+      "count": 3017
+    },
+    "buckets": {
+      "fine_grained_visual": {
+        "accuracy": 0.39339513325608344,
+        "count": 1726
+      },
+      "high_level_reasoning": {
+        "accuracy": 0.6034082106893881,
+        "count": 1291
+      }
+    },
+    "sources": {
+      "scienceqa": {
+        "accuracy": 0.6028755577590481,
+        "count": 2017
+      },
+      "textvqa": {
+        "accuracy": 0.096,
+        "count": 500
+      },
+      "vqav2": {
+        "accuracy": 0.388,
+        "count": 500
+      }
+    },
+    "experiment_name": "mlp_2layer",
+    "trainable_params": 6327896
+  },
+  "xattn_resampler": {
+    "overall": {
+      "accuracy": 0.4370787758258756,
+      "count": 3017
+    },
+    "buckets": {
+      "fine_grained_visual": {
+        "accuracy": 0.3706064117419853,
+        "count": 1726
+      },
+      "high_level_reasoning": {
+        "accuracy": 0.5259488768396592,
+        "count": 1291
+      }
+    },
+    "sources": {
+      "scienceqa": {
+        "accuracy": 0.5428854734754586,
+        "count": 2017
+      },
+      "textvqa": {
+        "accuracy": 0.09,
+        "count": 500
+      },
+      "vqav2": {
+        "accuracy": 0.35733333333333334,
+        "count": 500
+      }
+    },
+    "experiment_name": "xattn_resampler",
+    "trainable_params": 6348224
+  },
+  "multidepth_connector": {
+    "overall": {
+      "accuracy": 0.46624682355540825,
+      "count": 3017
+    },
+    "buckets": {
+      "fine_grained_visual": {
+        "accuracy": 0.39436075704905366,
+        "count": 1726
+      },
+      "high_level_reasoning": {
+        "accuracy": 0.5623547637490317,
+        "count": 1291
+      }
+    },
+    "sources": {
+      "scienceqa": {
+        "accuracy": 0.5756073376301438,
+        "count": 2017
+      },
+      "textvqa": {
+        "accuracy": 0.09666666666666666,
+        "count": 500
+      },
+      "vqav2": {
+        "accuracy": 0.39466666666666667,
+        "count": 500
+      }
+    },
+    "experiment_name": "multidepth_connector",
+    "trainable_params": 6337595
+  }
+}

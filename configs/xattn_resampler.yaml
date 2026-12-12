@@ -1,0 +1,44 @@
+experiment_name: xattn_resampler
+seed: 42
+
+model:
+  vision_model_name: google/siglip-base-patch16-224
+  llm_model_name: Qwen/Qwen2.5-0.5B-Instruct
+  dtype: bfloat16
+  vision_layers: [4, 8, 12]
+  gradient_checkpointing: true
+  attn_implementation: sdpa
+
+connector:
+  type: xattn_resampler
+  num_queries: 64
+  embed_dim: 832
+  num_heads: 8
+  ffn_mult: 2
+
+data:
+  train_manifest: data/manifests/train.jsonl
+  val_manifest: data/manifests/val.jsonl
+  test_manifest: data/manifests/test.jsonl
+  data_root: data
+  max_prompt_length: 192
+  max_answer_length: 48
+  num_workers: 4
+
+training:
+  output_dir: outputs/xattn_resampler
+  epochs: 3
+  per_device_batch_size: 8
+  grad_accum_steps: 4
+  learning_rate: 5.0e-4
+  weight_decay: 0.01
+  betas: [0.9, 0.999]
+  warmup_ratio: 0.05
+  max_grad_norm: 1.0
+  eval_steps: 200
+  log_steps: 25
+  save_best_only: true
+
+evaluation:
+  batch_size: 16
+  max_new_tokens: 32
